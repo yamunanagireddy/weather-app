@@ -1,0 +1,310 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+    font-family: "Outfit", sans-serif;
+    font-family: "Nunito", sans-serif;
+    transition:0.3s ease;
+    box-sizing:border-box;
+}
+body{
+    margin:0;
+    width: 100%;
+    min-height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.45)),url("./images/weatherimg.jpg");
+    background-position:center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family:sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.searchbar{
+    height: 10vh;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.searchbarparentDiv{
+   width:60%;
+   height: fit-content;
+   position: relative;
+}
+
+.inputfield{
+    width:100%;
+    border-radius: 25px;
+    padding:10px;
+    outline: none;
+}
+
+.searchicon{
+   position: absolute;
+   right:10px;
+   top:1px;
+}
+.searchicon:hover{
+    cursor: pointer;
+}
+.maincontentparentDiv{
+    height: 90vh;
+    padding:20px;
+    gap:20px;
+}
+.leftdiv{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.leftchild{
+    background: rgba(212,212,212,0.4);
+    width: 85%;
+    height: 40vh;
+    margin: auto;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+}
+
+.currenttempDev h6{
+    font-size: large;
+}
+#cityname{
+    font-size: xx-large;
+    font-weight:700;
+}
+
+#citytemp{
+    font-size: x-large;
+    font-weight:700;
+}
+
+.rightdiv{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.fivedays{
+    font-size: x-large;
+}
+.rightrow{
+    height: 27vh;
+    width: 100%;
+}
+.extramatric{
+    background: rgba(212,212,212,0.4);
+    padding:5% 2%;
+    width:fit-content;
+    border-radius:15px;
+    align-items: center;
+}
+.rowtw0div{
+   background: rgba(212,212,212,0.4); 
+     backdrop-filter: blur(15px); 
+     width: 45%;
+     height:85%;
+     border-radius: 15px;
+}
+.todayTemp{
+     background: rgba(212,212,212,0.4);
+     width: fit-content;
+     padding: 15px; 
+     border-radius: 15px;
+     backdrop-filter: blur(15px);
+     text-align: center;
+     display:flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap:10px;
+}
+
+
+@media (max-width:992px){
+
+.searchbarparentDiv{
+    width:85%;
+}
+
+.maincontentparentDiv{
+    flex-direction:column;
+    height:auto;
+}
+
+.leftdiv,
+.rightdiv{
+    width:100%;
+}
+
+.rightrow{
+    height:auto;
+}
+
+.rowone{
+    display:grid !important;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.rowtwo{
+    flex-direction:column;
+    gap:20px;
+}
+
+.rowtw0div{
+    width:100%;
+}
+
+.rowthree>div{
+    flex-wrap:wrap;
+    justify-content:center !important;
+}
+
+.todayTemp{
+    width:120px;
+}
+
+}
+
+
+/* ==========================
+        MOBILE
+========================== */
+
+@media (max-width:768px){
+
+.searchbar{
+    height:auto;
+    padding:15px;
+}
+
+.searchbarparentDiv{
+    width:100%;
+}
+
+.inputfield{
+    padding:12px 45px 12px 15px;
+}
+
+.searchicon{
+    width:35px;
+}
+
+.maincontentparentDiv{
+    padding:15px;
+}
+
+.leftchild{
+    height:auto;
+    padding:20px;
+}
+
+.currenttempDev{
+    text-align:center;
+    align-items:center;
+}
+
+.forcastrow{
+    flex-direction:column;
+    gap:10px;
+    padding:10px 0;
+}
+
+.rowone{
+    grid-template-columns:1fr;
+}
+
+.extramatric{
+    width:100%;
+    justify-content:center;
+}
+
+.rowtwo{
+    gap:15px;
+}
+
+.rowtw0div{
+    width:100%;
+    height:auto;
+}
+
+.rowtw0div>div{
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.sunrise .d-flex{
+    flex-direction:column;
+    gap:20px;
+}
+
+.todayTemp{
+    width:95px;
+    padding:10px;
+}
+
+.todayTemp img{
+    width:30px;
+}
+
+.todayTemp h5{
+    font-size:18px;
+}
+
+.fivedays{
+    text-align:center;
+}
+
+#cityname{
+    font-size:30px;
+}
+
+#citytemp{
+    font-size:24px;
+}
+
+}
+
+.leftchild,
+.rowtw0div,
+.extramatric,
+.rowthree{
+
+background:rgba(255,255,255,.18);
+
+border:1px solid rgba(255,255,255,.2);
+
+backdrop-filter:blur(18px);
+
+-webkit-backdrop-filter:blur(18px);
+
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+transition:.3s;
+
+}
+
+
+
+
+body{
+
+background-image:
+linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.45)),
+url("./images/weatherimg.jpg");
+
+background-size:cover;
+background-position:center;
+
+}
